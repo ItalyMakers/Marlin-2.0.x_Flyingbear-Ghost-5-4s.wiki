@@ -14,9 +14,26 @@ Quindi come da figura, andiamo sulle **Estensioni **e poi digitiamo **Platformio
 
 Clicchiamo sull’icona a forma di “**Alieno**” e installiamo il **plug-in aggiuntivo**. 
 
-## Python
+### Python
 cercare anche python e installarlo
 
 ![image](https://user-images.githubusercontent.com/84046448/168473345-88470ea4-9899-46e5-ab8c-176e16e4aefc.png)
+
+
+
+Bene, se siete arrivati fino qui, una piccola parte è già fatta! 
+Adesso dopo aver installato **Platformio **siamo pronti a procedere. Possiamo caricare il nostro **Custom FIRMWARE**. 
+
+
+## Caricare il firmware su Visual Studio Code
+Per fare questo, rechiamoci appunto su **Platformio**, quindi premiamo la faccina **dell’Alieno** che troviamo alla nostra **sinistra** e premiamo il tasto **Open**. Poi rechiamoci a **destra** e clicchiamo su **Open Project** e infine cerchiamo la cartella del nostro **Custom Firmware** e clicchiamo su **Open Marlin**. 
+Insomma, il tastone **BLU** sotto la schermata. 
+
+Tranquilli, la prima volta probabilmente vi dirà se la fonte è attendibile, cliccate **si** e continuate. 
+
+![image](https://user-images.githubusercontent.com/84046448/168473586-5a450f66-971b-48cf-b9ac-8a794e76bc85.png)
+![image](https://user-images.githubusercontent.com/84046448/168473591-7d37c730-7b11-4834-9a7e-4ddd7f91d32e.png)
+![image](https://user-images.githubusercontent.com/84046448/168473599-1bf241bd-ba3e-4117-9320-72877589804f.png)
+![image](https://user-images.githubusercontent.com/84046448/168473614-b44c3fbe-c133-4700-bec5-16fdfbca0232.png)
 
 

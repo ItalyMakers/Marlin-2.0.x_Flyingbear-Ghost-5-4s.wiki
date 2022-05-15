@@ -1,4 +1,4 @@
-Siammo arrivati al nostro progetto che si presenterà così:
+Siamo arrivati al nostro progetto che si presenterà così:
 
 ![image](https://user-images.githubusercontent.com/84046448/168473813-f6ed15f0-d462-443a-bd5a-39db9aeaffcc.png)
 

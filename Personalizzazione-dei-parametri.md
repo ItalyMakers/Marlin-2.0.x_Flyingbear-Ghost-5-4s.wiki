@@ -46,6 +46,16 @@ Per chi ha il sensore, deve inserire **l’offset**, ovvero la distanza tra punt
 
 Nel mio caso le mie coordinate sono **55**. Nel vostro potrete avere ulteriori coordinate da inserire con il (`-`) davanti. Dipende tutto dal supporto che avrete utilizzato. 
 
+ultima "chicca" presente solo in questo firmware, per ora, è la doppia regolazione con **bltouch** **e manuale**
+![image](https://user-images.githubusercontent.com/84046448/168475165-5ad877a7-c565-43f3-8c67-52e50309c6fa.png)
+
+ablitando questa riga sarà possibile avere sia la calibrazione manuale che BLtouch assieme, così da rendere le micro-correzioni dell'asse Z infinitesimali
+```c++
+  // permette la calibrazione manuale oltre che tramite BLTOUCH
+  #define FBGHOST_ADD_5_POINTS
+```
+ 
+
 
 ## Drivers
 Adesso rechiamoci nella sezione dei Driver e selezioniamo quelli che abbiamo sulla nostra scheda madre. Anche qui per facilitare le cose, DAVIDE ZAVATTERO, ha creato alcuni **custom** già pronti. 
@@ -109,6 +119,7 @@ potete cambiare anche le label, se ad esempio volete mettere temperature di defa
 
 # Ultimi settaggi
 Ultima cosa che vi consiglio è quella di disabilitare il **preriscaldamento** del Nozzle per fare la calibrazione del piano con il sensore di livellamento! 
+
 ![image](https://user-images.githubusercontent.com/84046448/168474990-99099dcb-87ce-499d-aaf2-01cb506f7898.png)
 
 Come da foto, basta mettere `//` prima del `#define`. 

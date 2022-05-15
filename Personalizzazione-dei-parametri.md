@@ -29,6 +29,10 @@ nel file `platformio.ini` assicurarsi che sia settata la scheda madre corretta.
 
 ![image](https://user-images.githubusercontent.com/84046448/168478147-90cd8238-b5d5-4185-92ca-f7382d1a482a.png)
 
+Per dubbi si può verificare cosa riportano sul firmware rilasciato dal produttore delle schede madri MKS.
+[makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware](https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware)
+questa versione del firmware è una evoluzione basata su quella versione.
+
 
 ## Modello
 A questo punto selezioniamo il modello della nostra stampante! **GHOST 5** o **GHOST 4S**. 

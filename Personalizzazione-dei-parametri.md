@@ -24,6 +24,12 @@ Nel mio caso, la Scheda Madre è la prima selezionata.
 Per selezionare una dicitura, basta soltanto rimuovere i due segni `//` prima del `#define` o se vogliamo deselezionare, aggiungere i due segni `//` sempre prima del `#define`. 
 in modo tale da non avere commentata l'unica scelta corretta.
 
+### file platformio.ini
+nel file `platformio.ini` assicurarsi che sia settata la scheda madre corretta.
+
+![image](https://user-images.githubusercontent.com/84046448/168478147-90cd8238-b5d5-4185-92ca-f7382d1a482a.png)
+
+
 ## Modello
 A questo punto selezioniamo il modello della nostra stampante! **GHOST 5** o **GHOST 4S**. 
 
